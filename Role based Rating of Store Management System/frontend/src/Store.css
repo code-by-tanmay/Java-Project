@@ -1,0 +1,27 @@
+.store-dashboard {
+  padding: 40px;
+  font-family: sans-serif;
+  background: #f9fcff;
+}
+
+.store-dashboard h1 {
+  margin-bottom: 20px;
+}
+
+.ratings-list {
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  margin-top: 20px;
+  box-shadow: 0 0 6px rgba(0,0,0,0.1);
+}
+
+.ratings-list ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+.ratings-list li {
+  padding: 8px 0;
+  font-size: 16px;
+}

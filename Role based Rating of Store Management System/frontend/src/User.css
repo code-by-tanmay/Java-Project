@@ -1,0 +1,36 @@
+.user-dashboard {
+  padding: 30px;
+  font-family: sans-serif;
+  background: #eef2f7;
+}
+
+.search-box {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 20px;
+  font-size: 16px;
+}
+
+.store-list {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.store-card {
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 0 8px rgba(0,0,0,0.1);
+}
+
+.store-card h3 {
+  margin-bottom: 10px;
+}
+
+.store-card select,
+.store-card button {
+  margin-top: 10px;
+  padding: 10px;
+  font-size: 15px;
+}
