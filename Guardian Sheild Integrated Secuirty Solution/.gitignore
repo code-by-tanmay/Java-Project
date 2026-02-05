@@ -1,0 +1,28 @@
+# Compiled files
+*.class
+*.jar
+*.war
+
+# Logs
+*.log
+
+# IDE files
+.idea/
+.vscode/
+*.iml
+
+# Build folders
+target/
+bin/
+build/
+
+# Server files
+/.tomcat/
+/apache-tomcat*/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Environment files
+.env

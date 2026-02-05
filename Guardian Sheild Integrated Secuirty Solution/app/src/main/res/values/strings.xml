@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">GuardianShield</string>
+
+    <style name="MenuItemTitleStyle">
+        <item name="android:textColor">@android:color/black</item>
+    </style>
+
+    <string name="base_url">http://192.168.102.101:8081/GuardianShield/</string>
+
+</resources>
